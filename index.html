@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Massage Training & Accreditation | Beata Digital Academy</title>
+  <meta name="description" content="On-demand massage training, accredited courses, and holistic support for therapists — learn anytime with the Beata Digital Academy App." />
+  <meta name="theme-color" content="#0f172a" />
+
+  <!-- Basic styling for clean, modern UI/UX -->
+  <style>
+    :root{
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --muted: #6b7280;
+      --accent: #0ea5a4; /* teal-ish */
+      --accent-700: #059e98;
+      --text: #0f172a;
+      --radius: 12px;
+      --shadow: 0 6px 20px rgba(15,23,42,0.08);
+      --max-width: 980px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg, var(--bg), #edf2f7);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.6;
+      padding: 40px 20px;
+    }
+
+    .container{
+      max-width:var(--max-width);
+      margin:0 auto;
+    }
+
+    .card{
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:28px;
+    }
+
+    header.site-header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      margin-bottom:18px;
+    }
+
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+
+    .logo{
+      width:54px;
+      height:54px;
+      border-radius:10px;
+      background:linear-gradient(135deg,var(--accent),var(--accent-700));
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      color:white;
+      font-weight:700;
+      font-size:18px;
+      box-shadow: 0 6px 18px rgba(14,165,164,0.18);
+    }
+
+    h1{
+      font-size:22px;
+      margin:0;
+      letter-spacing:-0.2px;
+    }
+
+    .sub{
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .hero{
+      display:grid;
+      grid-template-columns: 1fr 320px;
+      gap:20px;
+      align-items:start;
+    }
+
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+    }
+
+    .lead{
+      margin:14px 0 18px 0;
+      color:var(--muted);
+      font-size:15px;
+    }
+
+    .meta{
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      margin-top:12px;
+    }
+
+    .pill{
+      background:#eef2f2;
+      padding:6px 10px;
+      border-radius:999px;
+      font-size:13px;
+      color:var(--muted);
+    }
+
+    .cta{
+      display:flex;
+      gap:10px;
+      margin-top:18px;
+      align-items:center;
+    }
+
+    .btn{
+      background:var(--accent);
+      color:white;
+      padding:10px 14px;
+      border-radius:10px;
+      border:0;
+      font-weight:600;
+      cursor:pointer;
+      transition:transform .12s ease, box-shadow .12s ease;
+      box-shadow: 0 6px 18px rgba(14,165,164,0.14);
+    }
+    .btn:hover{transform:translateY(-2px)}
+    .btn.secondary{
+      background:transparent;
+      color:var(--text);
+      border:1px solid #e6eef0;
+      box-shadow:none;
+      font-weight:600;
+    }
+
+    /* Content */
+    article h2{
+      font-size:18px;
+      margin:18px 0 10px;
+    }
+
+    article p{margin:10px 0; color: #374151; font-size:15px}
+
+    .aside-card{
+      background:linear-gradient(180deg,#ffffff, #fbffff);
+      border-radius:12px;
+      padding:16px;
+      box-shadow:0 6px 20px rgba(2,6,23,0.04);
+    }
+
+    /* FAQ styles */
+    .faq{
+      margin-top:18px;
+      border-top:1px dashed #e6eef0;
+      padding-top:18px;
+    }
+
+    .faq-item{
+      margin-bottom:8px;
+      background:transparent;
+      border-radius:10px;
+      overflow:hidden;
+    }
+
+    .faq-trigger{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:12px;
+      padding:12px;
+      cursor:pointer;
+      border-radius:8px;
+      transition:background .12s ease;
+    }
+    .faq-trigger:hover{background:#f7fafc}
+    .faq-title{font-weight:600; color: #0f172a; font-size:15px}
+    .faq-chevron{color:var(--muted); font-size:14px}
+
+    .faq-panel{
+      max-height:0;
+      overflow:hidden;
+      transition:max-height .22s cubic-bezier(.2,.9,.2,1);
+      padding:0 12px;
+      color:#4b5563;
+      font-size:14px;
+    }
+
+    .faq-panel.open{padding:12px; max-height:240px}
+
+    /* footer */
+    footer{
+      margin-top:18px;
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+    }
+
+    /* small helper */
+    .muted{color:var(--muted)}
+    .small{font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card" role="main" aria-labelledby="pageTitle">
+      <header class="site-header">
+        <div class="brand" aria-hidden="true">
+          <div class="logo">BD</div>
+          <div>
+            <h1 id="pageTitle">Massage Training & Accreditation — Beata Digital Academy</h1>
+            <div class="sub">On-demand courses, accredited certification, and holistic support for therapists</div>
+          </div>
+        </div>
+
+        <div class="meta" aria-hidden="true">
+          <div class="pill">Accredited Courses</div>
+          <div class="pill">On-Demand Videos</div>
+          <div class="pill">Community Forum</div>
+        </div>
+      </header>
+
+      <section class="hero" aria-labelledby="overviewHeading">
+        <div>
+          <p class="lead" id="overviewHeading">
+            The Beata Digital Academy App <a href="https://beatadigitalacademy.com/">Stretching Techniques</a>combines practical training, wellbeing tools and business guidance so massage therapists can learn, get accredited, and build a sustainable practice — all on a single platform.
+          </p>
+
+          <article>
+            <h2>Learn on Your Schedule</h2>
+            <p>
+              Access a library of professionally produced, on-demand video lessons that prepare you for certification and real-world practice. Topics cover technique foundations, motivation, and strategies to avoid burnout — so you can build a resilient career that fits your life.
+            </p>
+
+            <h2>Practical & Professional Support</h2>
+            <p>
+              Modules include soft-skill training, client management guidance, and business essentials for self-employed therapists. Each course is structured to move you from core skills to advanced accreditation with clarity and support.
+            </p>
+
+            <h2>Expert Leadership</h2>
+            <p>
+              Beata Aleksandrowicz brings over 35 years of teaching and clinical experience. Her methods combine technical excellence with compassionate, holistic care. The app reflects her lifetime of work developing training used by leading spas and therapists worldwide.
+            </p>
+
+            <h2>Community Connection</h2>
+            <p>
+              Join a private forum to exchange experiences, ask questions, and connect directly with Beata. This community element keeps learning collaborative, practical, and encouraging.
+            </p>
+
+            <div style="margin-top:16px;">
+              <button class="btn" onclick="document.getElementById('faq-first').scrollIntoView({behavior:'smooth'})">View FAQs</button>
+              <button class="btn secondary" style="margin-left:8px"><a href="https://beatadigitalacademy.com/">Download Program Guide</a></button>
+            </div>
+          </article>
+        </div>
+
+        <aside class="aside-card" aria-label="Program summary">
+          <h3 style="margin:0 0 8px 0">Program Snapshot</h3>
+          <p class="small muted" style="margin:0 0 12px 0">Everything you need to train, certify and grow — in one place.</p>
+
+          <ul style="padding-left:18px; margin:0 0 12px 0; color:#374151">
+            <li>On-demand video lessons</li>
+            <li>Accredited certification modules</li>
+            <li>Business & soft-skills training</li>
+            <li>Private community forum</li>
+            <li>Direct Q&A with Beata</li>
+          </ul>
+
+          <div style="margin-top:12px">
+            <strong style="display:block; font-size:20px; color:var(--accent)">Start learning today</strong>
+            <p class="muted small" style="margin:6px 0 0 0">Flexible pricing plans / monthly & annual options</p>
+            <div style="margin-top:12px;">
+              <button class="btn" onclick="alert('Thank you — interest noted!')"><a href="https://beatadigitalacademy.com/">Request Access</a></button>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="faq" id="faq-first" aria-labelledby="faqHeading">
+        <h2 id="faqHeading">Frequently Asked Questions</h2>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq1" data-target="faq1">
+            <span class="faq-title">Who is the Beata Digital Academy for?</span>
+            <span class="faq-chevron">+</span>
+          </button>
+          <div id="faq1" class="faq-panel" role="region" aria-hidden="true">
+            <p>The program is for all massage therapists — from beginners seeking certification to experienced practitioners looking to expand skills and receive professional accreditation.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq2" data-target="faq2">
+            <span class="faq-title">What makes this different from other training platforms?</span>
+            <span class="faq-chevron">+</span>
+          </button>
+          <div id="faq2" class="faq-panel" role="region" aria-hidden="true">
+            <p>This academy combines technical training, emotional and physical wellbeing resources, and practical business advice — all led by Beata's decades of industry experience and offered alongside a supportive community.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq3" data-target="faq3">
+            <span class="faq-title">Can I study at my own pace?</span>
+            <span class="faq-chevron">+</span>
+          </button>
+          <div id="faq3" class="faq-panel" role="region" aria-hidden="true">
+            <p>Yes. Lessons are pre-recorded and on-demand so you can learn when it suits you — ideal for working therapists and those with changing schedules.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq4" data-target="faq4">
+            <span class="faq-title">Are the modules accredited?</span>
+            <span class="faq-chevron">+</span>
+          </button>
+          <div id="faq4" class="faq-panel" role="region" aria-hidden="true">
+            <p>Yes. The training includes accredited modules recognized by leading professional bodies in the industry<a href="https://docs.google.com/spreadsheets/d/1KzBbK4CKOGUuIrS23H-uG2kDy4icDs5ZGqAjY5qQsfE/edit?usp=sharing">Stretching Techniques</a>. Accreditation details are provided within the program guide.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>© Beata Digital Academy — Professional massage training & accreditation</p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- lightweight JS for FAQ accordion and accessibility -->
+  <script>
+    (function(){
+      const triggers = document.querySelectorAll('.faq-trigger');
+      triggers.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-target');
+          const panel = document.getElementById(targetId);
+          const isOpen = panel.classList.contains('open');
+
+          // Close all panels (optional single-open behavior)
+          document.querySelectorAll('.faq-panel').forEach(p => {
+            p.classList.remove('open');
+            p.previousElementSibling && p.previousElementSibling.setAttribute('aria-expanded', 'false');
+            p.setAttribute('aria-hidden', 'true');
+            const chevron = p.previousElementSibling.querySelector('.faq-chevron');
+            if(chevron) chevron.textContent = '+';
+          });
+
+          if(!isOpen){
+            panel.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+            panel.setAttribute('aria-hidden', 'false');
+            const chevron = btn.querySelector('.faq-chevron');
+            if(chevron) chevron.textContent = '−';
+            // smooth reveal
+            panel.style.maxHeight = panel.scrollHeight + "px";
+          } else {
+            panel.style.maxHeight = '0';
+          }
+        });
+      });
+
+      // Ensure panels collapse properly on resize
+      window.addEventListener('resize', () => {
+        document.querySelectorAll('.faq-panel.open').forEach(p => {
+          p.style.maxHeight = p.scrollHeight + "px";
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
